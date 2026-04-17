@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="bg-glow"></div>
+  
+  <div class="container">
+    <header>
+      <div class="logo-orb"></div>
+      <h3>CF Rival Highlighter</h3>
+    </header>
+
+    <div id="login-warning" class="hidden warning">
+      Please log in to Codeforces.
+    </div>
+
+    <div id="app-controls">
+      <div id="session-banner" class="hidden session-banner"></div>
+
+      <div class="input-group">
+        <label>Target Handle</label>
+        <input type="text" id="target-handle" placeholder="e.g., tourist" spellcheck="false">
+      </div>
+
+      <div class="row">
+       
+        <div class="input-group flex-1">
+          <label>Min Rating</label>
+          <div class="stepper-wrap">
+            <button class="step-btn" data-target="min-rating" data-dir="-1">−</button>
+            <input type="text" inputmode="numeric" id="min-rating" value="800">
+            <button class="step-btn" data-target="min-rating" data-dir="1">+</button>
+          </div>
+        </div>
+        <div class="input-group flex-1">
+          <label>Max Rating</label>
+          <div class="stepper-wrap">
+            <button class="step-btn" data-target="max-rating" data-dir="-1">−</button>
+            <input type="text" inputmode="numeric" id="max-rating" value="1200">
+            <button class="step-btn" data-target="max-rating" data-dir="1">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="button-stack">
+        <button id="highlight-btn">Highlight Problems</button>
+        <button id="clear-btn" class="secondary hidden">Clear Highlights</button>
+      </div>
+
+      <div id="status-msg"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

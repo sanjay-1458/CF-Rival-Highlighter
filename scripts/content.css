@@ -1,0 +1,8 @@
+
+.problems tr.rival-highlight td {
+    background-color: #d1ecf1 !important; 
+}
+
+.problems tr.accepted-problem td {
+    background-color: #d4edda !important; 
+}
