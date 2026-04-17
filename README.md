@@ -51,7 +51,7 @@ Step-by-step:
 
 1. Clone the repository:
    <hr>
-   git clone https://github.com/your-username/cf-rival-highlighter.git
+   git clone https://github.com/sanjay-1458/CF-Rival-Highlighter.git
    <hr>
 
 2. Open Browser Extensions Page:
